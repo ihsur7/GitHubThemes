@@ -1,0 +1,881 @@
+[
+  {
+    "color": "#00000080",
+    "usedFor": [
+      "widget.shadow"
+    ]
+  },
+  {
+    "color": "#0078D4",
+    "usedFor": [
+      "activityBar.activeBorder",
+      "activityBarBadge.background",
+      "button.background",
+      "focusBorder",
+      "menu.selectionBackground",
+      "panelTitle.activeBorder",
+      "progressBar.background",
+      "statusBar.focusBorder",
+      "statusBarItem.focusBorder",
+      "statusBarItem.remoteBackground",
+      "tab.activeBorderTop",
+      "terminal.tab.activeBorder",
+      "welcomePage.progress.foreground"
+    ]
+  },
+  {
+    "color": "#010409",
+    "usedFor": [
+      "editorOverviewRuler.border"
+    ]
+  },
+  {
+    "color": "#026EC1",
+    "usedFor": [
+      "button.hoverBackground"
+    ]
+  },
+  {
+    "color": "#090909",
+    "usedFor": [
+      "activityBar.border",
+      "editorGroupHeader.tabsBorder",
+      "notifications.border",
+      "panel.border",
+      "panelInput.border",
+      "sideBar.border",
+      "sideBarSectionHeader.border",
+      "statusBar.background",
+      "statusBar.border",
+      "statusBar.debuggingBackground",
+      "tab.border",
+      "tab.unfocusedActiveBorderTop",
+      "textBlockQuote.background",
+      "textCodeBlock.background",
+      "titleBar.activeBackground",
+      "titleBar.border",
+      "titleBar.inactiveBackground",
+      "welcomePage.tileBackground"
+    ]
+  },
+  {
+    "color": "#18191B",
+    "usedFor": [
+      "activityBar.background",
+      "dropdown.listBackground",
+      "editor.background",
+      "editorGroupHeader.tabsBackground",
+      "editorGutter.background",
+      "input.background",
+      "menu.background",
+      "notificationCenterHeader.background",
+      "notifications.background",
+      "panel.background",
+      "peekViewEditor.background",
+      "peekViewResult.background",
+      "sideBar.background",
+      "sideBarSectionHeader.background",
+      "statusBar.noFolderBackground",
+      "tab.activeBackground",
+      "tab.activeBorder",
+      "tab.hoverBackground",
+      "tab.inactiveBackground",
+      "tab.unfocusedActiveBorder",
+      "tab.unfocusedHoverBackground",
+      "terminal.background"
+    ]
+  },
+  {
+    "color": "#212121",
+    "usedFor": [
+      "terminal.border"
+    ]
+  },
+  {
+    "color": "#21262D",
+    "usedFor": [
+      "textSeparator.foreground"
+    ]
+  },
+  {
+    "color": "#222222",
+    "usedFor": [
+      "tab.selectedBackground"
+    ]
+  },
+  {
+    "color": "#2488DB",
+    "usedFor": [
+      "inputOption.activeBorder"
+    ]
+  },
+  {
+    "color": "#2489DB82",
+    "usedFor": [
+      "inputOption.activeBackground"
+    ]
+  },
+  {
+    "color": "#252629",
+    "usedFor": [
+      "debugToolBar.background",
+      "editorHoverWidget.background",
+      "editorSuggestWidget.background",
+      "editorWidget.background",
+      "peekViewTitle.background",
+      "quickInput.background"
+    ]
+  },
+  {
+    "color": "#26477866",
+    "usedFor": [
+      "chat.slashCommandBackground"
+    ]
+  },
+  {
+    "color": "#2A66DE",
+    "usedFor": [
+      "terminal.ansiBlue"
+    ]
+  },
+  {
+    "color": "#313131",
+    "usedFor": [
+      "button.secondaryBackground",
+      "checkbox.background",
+      "dropdown.background",
+      "settings.dropdownBackground",
+      "widget.border"
+    ]
+  },
+  {
+    "color": "#369432",
+    "usedFor": [
+      "ports.iconRunningProcessForeground"
+    ]
+  },
+  {
+    "color": "#383A49",
+    "usedFor": [
+      "actionBar.toggledBackground"
+    ]
+  },
+  {
+    "color": "#383B3D",
+    "usedFor": [
+      "list.dropBackground"
+    ]
+  },
+  {
+    "color": "#3A3D41",
+    "usedFor": [
+      "editor.inactiveSelectionBackground",
+      "terminal.inactiveSelectionBackground"
+    ]
+  },
+  {
+    "color": "#3C3C3C",
+    "usedFor": [
+      "button.secondaryHoverBackground",
+      "checkbox.border",
+      "dropdown.border",
+      "input.border",
+      "pickerGroup.border",
+      "settings.dropdownBorder",
+      "textPreformat.background"
+    ]
+  },
+  {
+    "color": "#3D3F42",
+    "usedFor": [
+      "editorHoverWidget.border",
+      "editorSuggestWidget.border"
+    ]
+  },
+  {
+    "color": "#3D897A80",
+    "usedFor": [
+      "diffEditor.insertedTextBackground"
+    ]
+  },
+  {
+    "color": "#3FA26633",
+    "usedFor": [
+      "diffEditor.insertedLineBackground"
+    ]
+  },
+  {
+    "color": "#404040",
+    "usedFor": [
+      "editorIndentGuide.background1"
+    ]
+  },
+  {
+    "color": "#427CE3",
+    "usedFor": [
+      "editorGutter.modifiedBackground"
+    ]
+  },
+  {
+    "color": "#438E6B",
+    "usedFor": [
+      "editorGutter.addedBackground"
+    ]
+  },
+  {
+    "color": "#454545",
+    "usedFor": [
+      "menu.border",
+      "menu.separatorBackground"
+    ]
+  },
+  {
+    "color": "#469C72",
+    "usedFor": [
+      "terminal.ansiGreen"
+    ]
+  },
+  {
+    "color": "#4DAAFC",
+    "usedFor": [
+      "textLink.activeForeground",
+      "textLink.foreground"
+    ]
+  },
+  {
+    "color": "#53B7D3",
+    "usedFor": [
+      "terminal.ansiCyan"
+    ]
+  },
+  {
+    "color": "#59A4F9",
+    "usedFor": [
+      "markdownAlert.note.foreground"
+    ]
+  },
+  {
+    "color": "#5B8CE5",
+    "usedFor": [
+      "terminal.ansiBrightBlue"
+    ]
+  },
+  {
+    "color": "#616161",
+    "usedFor": [
+      "badge.background",
+      "textBlockQuote.border"
+    ]
+  },
+  {
+    "color": "#64C9E2",
+    "usedFor": [
+      "terminal.ansiBrightCyan"
+    ]
+  },
+  {
+    "color": "#6CADDF",
+    "usedFor": [
+      "tab.selectedBorderTop"
+    ]
+  },
+  {
+    "color": "#6E7681",
+    "usedFor": [
+      "editorLineNumber.foreground"
+    ]
+  },
+  {
+    "color": "#6E768166",
+    "usedFor": [
+      "statusBarItem.prominentBackground"
+    ]
+  },
+  {
+    "color": "#6E7A8540",
+    "usedFor": [
+      "editor.linkedEditingBackground"
+    ]
+  },
+  {
+    "color": "#707070",
+    "usedFor": [
+      "editorIndentGuide.activeBackground1"
+    ]
+  },
+  {
+    "color": "#7AAE92",
+    "usedFor": [
+      "gitDecoration.addedResourceForeground"
+    ]
+  },
+  {
+    "color": "#7BA2E9",
+    "usedFor": [
+      "gitDecoration.modifiedResourceForeground"
+    ]
+  },
+  {
+    "color": "#82D2CE",
+    "usedFor": [
+      "tokenColors: constant.language.boolean, constant.language.undefined, constant.language.null (foreground)",
+      "tokenColors: constant.language.false.cpp, constant.language.true.cpp (foreground)",
+      "tokenColors: constant.language.json.comments (foreground)",
+      "tokenColors: constant.regexp.xi (foreground)",
+      "tokenColors: emphasis md (foreground)",
+      "tokenColors: entity.name.tag.laravel-blade, support.constant.laravel-blade (foreground)",
+      "tokenColors: entity.name.tag.yaml, support.type.property-name.toml, support.type.property-name.table.toml (foreground)",
+      "tokenColors: keyword (foreground)",
+      "tokenColors: keyword.operator.arithmetic.go, keyword.operator.address.go (foreground)",
+      "tokenColors: keyword.operator.assignment.c,keyword.operator.comparison.c,keyword.operator.c,keyword.operator.increment.c,keyword.operator.decrement.c,keyword.operator.bitwise.shift.c,keyword.operator.assignment.cpp,keyword.operator.comparison.cpp,keyword.operator.cpp,keyword.operator.increment.cpp,keyword.operator.decrement.cpp,keyword.operator.bitwise.shift.cpp (foreground)",
+      "tokenColors: keyword.operator.assignment.compound (foreground)",
+      "tokenColors: keyword.operator.delete (foreground)",
+      "tokenColors: keyword.operator.error-control.php (foreground)",
+      "tokenColors: keyword.operator.expression.instanceof, keyword.operator.new, keyword.operator.ternary, keyword.operator.optional, keyword.operator.expression.keyof, keyword.operator.expression.delete, keyword.operator.expression.in, keyword.operator.expression.of, keyword.operator.expression.typeof, keyword.operator.expression.void (foreground)",
+      "tokenColors: keyword.operator.heredoc.php,keyword.operator.nowdoc.php (foreground)",
+      "tokenColors: keyword.operator.instanceof.java (foreground)",
+      "tokenColors: keyword.operator.logical.python (foreground)",
+      "tokenColors: keyword.operator.module (foreground)",
+      "tokenColors: keyword.operator.regexp.php (foreground)",
+      "tokenColors: keyword.operator.sigil.rust (foreground)",
+      "tokenColors: keyword.operator.sizeof.c,keyword.operator.sizeof.cpp (foreground)",
+      "tokenColors: keyword.operator.type.php (foreground)",
+      "tokenColors: markup.italic, punctuation.definition.italic,todo.emphasis (foreground)",
+      "tokenColors: markup.underline.link.markdown,markup.underline.link.image.markdown (foreground)",
+      "tokenColors: meta.selector (foreground)",
+      "tokenColors: punctuation.definition.heading.markdown (foreground)",
+      "tokenColors: punctuation.definition.raw.markdown, markup.fenced_code.block.markdown punctuation.definition.markdown, punctuation.definition.markdown (foreground)",
+      "tokenColors: punctuation.definition.template-expression.begin, punctuation.definition.template-expression.end, punctuation.section.embedded (foreground)",
+      "tokenColors: punctuation.quasi.element (foreground)",
+      "tokenColors: punctuation.section.embedded.begin,punctuation.section.embedded.end (foreground)",
+      "tokenColors: punctuation.separator.c,punctuation.separator.cpp (foreground)",
+      "tokenColors: storage, token.storage (foreground)",
+      "tokenColors: string.regexp (foreground)",
+      "tokenColors: support.constant.edge (foreground)",
+      "tokenColors: support.type.primitive.ts,support.type.builtin.ts,support.type.primitive.tsx,support.type.builtin.tsx (foreground)",
+      "tokenColors: support.type.python (foreground)",
+      "tokenColors: support.type.texture.hlsl, support.type.sampler.hlsl, support.type.object.hlsl, support.type.object.rw.hlsl, support.type.fx.hlsl (foreground)",
+      "tokenColors: token.debug-token (foreground)",
+      "tokenColors: token.package.keyword (foreground)",
+      "tokenColors: variable.language.this.cpp (foreground)",
+      "tokenColors: variable.other.generic-type.haskell (foreground)"
+    ]
+  },
+  {
+    "color": "#85B6FF",
+    "usedFor": [
+      "chat.slashCommandForeground"
+    ]
+  },
+  {
+    "color": "#868686",
+    "usedFor": [
+      "activityBar.inactiveForeground",
+      "statusBar.foreground"
+    ]
+  },
+  {
+    "color": "#87C3FF",
+    "usedFor": [
+      "tokenColors: entity.name.tag.html (foreground)",
+      "tokenColors: meta.property-name.css (foreground)",
+      "tokenColors: support.class, entity.name.type.class (foreground)"
+    ]
+  },
+  {
+    "color": "#89D185",
+    "usedFor": [
+      "markdownAlert.tip.foreground"
+    ]
+  },
+  {
+    "color": "#909192",
+    "usedFor": [
+      "tokenColors: comment, punctuation.definition.comment, comment.line.double-slash, comment.block.documentation (foreground)",
+      "tokenColors: markup.quote.markdown (foreground)"
+    ]
+  },
+  {
+    "color": "#97DC92",
+    "usedFor": [
+      "terminal.ansiBrightGreen"
+    ]
+  },
+  {
+    "color": "#989898",
+    "usedFor": [
+      "input.placeholderForeground"
+    ]
+  },
+  {
+    "color": "#9D9D9D",
+    "usedFor": [
+      "descriptionForeground",
+      "panelTitle.inactiveForeground",
+      "tab.inactiveForeground",
+      "titleBar.inactiveForeground"
+    ]
+  },
+  {
+    "color": "#9E6A03",
+    "usedFor": [
+      "editor.findMatchBackground"
+    ]
+  },
+  {
+    "color": "#A4A4A4",
+    "usedFor": [
+      "tokenColors: punctuation.definition.tag (foreground)"
+    ]
+  },
+  {
+    "color": "#A8CC7C",
+    "usedFor": [
+      "tokenColors: keyword.control.directive (foreground)",
+      "tokenColors: keyword.control.directive.include.cpp (foreground)",
+      "tokenColors: meta.function.decorator.python, punctuation.definition.decorator.python, entity.name.function.decorator.python (foreground)",
+      "tokenColors: string.quoted.binary.single.python (foreground)"
+    ]
+  },
+  {
+    "color": "#AAA0FA",
+    "usedFor": [
+      "tokenColors: accent.xi (foreground)",
+      "tokenColors: constant.character.xi (foreground)",
+      "tokenColors: entity.name.goto-label.php,support.other.php (foreground)",
+      "tokenColors: entity.name.tag.template, entity.name.tag.script, entity.name.tag.style (foreground)",
+      "tokenColors: entity.other.attribute-name (foreground)",
+      "tokenColors: entity.other.attribute-name.id (foreground)",
+      "tokenColors: keyword.operator.expression.import (foreground)",
+      "tokenColors: keyword.other.special-method (foreground)",
+      "tokenColors: markup.heading punctuation.definition.heading, entity.name.section (foreground)",
+      "tokenColors: meta.attribute.python (foreground)",
+      "tokenColors: meta.diff.header.from-file,meta.diff.header.to-file,punctuation.definition.from-file.diff,punctuation.definition.to-file.diff (foreground)",
+      "tokenColors: meta.function-call.generic.python (foreground)",
+      "tokenColors: meta.function-call.php,meta.function-call.object.php,meta.function-call.static.php (foreground)",
+      "tokenColors: meta.method.groovy (foreground)",
+      "tokenColors: meta.method.java (foreground)",
+      "tokenColors: string.other.link.title.markdown,string.other.link.description.markdown (foreground)",
+      "tokenColors: string.unquoted.plain.out.yaml, constant.language.boolean.yaml (foreground)",
+      "tokenColors: support.function.std.rust (foreground)",
+      "tokenColors: support.type.property-name.json (foreground)",
+      "tokenColors: support.type.type.flowtype (foreground)",
+      "tokenColors: support.variable.property, variable.other.property, variable.other.object.property, variable.other.property.ts, meta.definition.property.ts (foreground)",
+      "tokenColors: token.info-token (foreground)"
+    ]
+  },
+  {
+    "color": "#ADD6FF26",
+    "usedFor": [
+      "editor.selectionHighlightBackground"
+    ]
+  },
+  {
+    "color": "#B180D7",
+    "usedFor": [
+      "markdownAlert.important.foreground"
+    ]
+  },
+  {
+    "color": "#B8004933",
+    "usedFor": [
+      "diffEditor.removedLineBackground"
+    ]
+  },
+  {
+    "color": "#BB800966",
+    "usedFor": [
+      "peekViewEditor.matchHighlightBackground",
+      "peekViewResult.matchHighlightBackground",
+      "settings.modifiedItemIndicator"
+    ]
+  },
+  {
+    "color": "#BBBBBB",
+    "usedFor": [
+      "quickInput.foreground"
+    ]
+  },
+  {
+    "color": "#C3C5C9",
+    "usedFor": [
+      "terminal.ansiBrightWhite"
+    ]
+  },
+  {
+    "color": "#CC7C8A",
+    "usedFor": [
+      "tokenColors: variable.language (foreground)"
+    ]
+  },
+  {
+    "color": "#CCA700",
+    "usedFor": [
+      "markdownAlert.warning.foreground"
+    ]
+  },
+  {
+    "color": "#CCCCCC",
+    "usedFor": [
+      "statusBar.debuggingForeground"
+    ]
+  },
+  {
+    "color": "#CE55CD",
+    "usedFor": [
+      "terminal.ansiMagenta"
+    ]
+  },
+  {
+    "color": "#CFCFCF",
+    "usedFor": [
+      "terminal.ansiBlack"
+    ]
+  },
+  {
+    "color": "#D05261",
+    "usedFor": [
+      "editorGutter.deletedBackground",
+      "gitDecoration.deletedResourceForeground"
+    ]
+  },
+  {
+    "color": "#D0D0D0",
+    "usedFor": [
+      "textPreformat.foreground"
+    ]
+  },
+  {
+    "color": "#D5943A",
+    "usedFor": [
+      "terminal.ansiYellow"
+    ]
+  },
+  {
+    "color": "#D6D6DD",
+    "usedFor": [
+      "tokenColors: block.scope.end,block.scope.begin (foreground)",
+      "tokenColors: comment markup.link (foreground)",
+      "tokenColors: constant.character.character-class.regexp.xi (foreground)",
+      "tokenColors: constant.character.entity (foreground)",
+      "tokenColors: constant.character.escape (foreground)",
+      "tokenColors: constant.keyword.clojure (foreground)",
+      "tokenColors: constant.language.symbol.elixir (foreground)",
+      "tokenColors: constant.language.symbol.ruby (foreground)",
+      "tokenColors: constant.other.color.rgb-value.xi (foreground)",
+      "tokenColors: constant.other.symbol (foreground)",
+      "tokenColors: entity.name.class.xi (foreground)",
+      "tokenColors: entity.name.label.cs, markup.heading.setext.1.markdown, markup.heading.setext.2.markdown (foreground)",
+      "tokenColors: entity.name.variable.local.cs (foreground)",
+      "tokenColors: entity.other.attribute-name.pseudo-element, entity.other.attribute-name.pseudo-class (foreground)",
+      "tokenColors: function.brace (foreground)",
+      "tokenColors: function.parameter, function.parameter.ruby, function.parameter.cs (foreground)",
+      "tokenColors: invalid.illegal, invalid.illegal.bad-ampersand.html, invalid.broken, invalid.deprecated, invalid.unimplemented (foreground)",
+      "tokenColors: invalid.xi (foreground)",
+      "tokenColors: keyword.control.xi (foreground)",
+      "tokenColors: keyword.operator (foreground)",
+      "tokenColors: keyword.operator.arithmetic, keyword.operator.comparison, keyword.operator.decrement, keyword.operator.increment, keyword.operator.relational (foreground)",
+      "tokenColors: keyword.operator.assignment (foreground)",
+      "tokenColors: keyword.operator.assignment.compound.js,keyword.operator.assignment.compound.ts (foreground)",
+      "tokenColors: keyword.operator.bitwise (foreground)",
+      "tokenColors: keyword.operator.channel (foreground)",
+      "tokenColors: keyword.operator.comparison.php (foreground)",
+      "tokenColors: keyword.operator.css,keyword.operator.scss,keyword.operator.less (foreground)",
+      "tokenColors: keyword.operator.logical (foreground)",
+      "tokenColors: keyword.operator.logical.php,keyword.operator.bitwise.php,keyword.operator.arithmetic.php (foreground)",
+      "tokenColors: keyword.operator.misc.rust (foreground)",
+      "tokenColors: markup.deleted.diff (foreground)",
+      "tokenColors: markup.heading (foreground)",
+      "tokenColors: markup.heading.setext (foreground)",
+      "tokenColors: meta.arguments.coffee, variable.parameter.function.coffee (foreground)",
+      "tokenColors: meta.brace.square (foreground)",
+      "tokenColors: meta.definition.variable.name.groovy (foreground)",
+      "tokenColors: meta.definition.variable.name.java (foreground)",
+      "tokenColors: meta.function.c,meta.function.cpp (foreground)",
+      "tokenColors: meta.object-literal.key,support.variable.object.process,support.variable.object.node (foreground)",
+      "tokenColors: meta.property.object (foreground)",
+      "tokenColors: meta.scope.prerequisites.makefile (foreground)",
+      "tokenColors: meta.symbol.clojure (foreground)",
+      "tokenColors: meta.template.expression (foreground)",
+      "tokenColors: punctuation.definition.arguments.begin.python,punctuation.definition.arguments.end.python,punctuation.separator.arguments.python,punctuation.definition.list.begin.python,punctuation.definition.list.end.python (foreground)",
+      "tokenColors: punctuation.definition.block.sequence.item.yaml (foreground)",
+      "tokenColors: punctuation.definition.delayed.unison,punctuation.definition.list.begin.unison,punctuation.definition.list.end.unison,punctuation.definition.ability.begin.unison,punctuation.definition.ability.end.unison,punctuation.operator.assignment.as.unison,punctuation.separator.pipe.unison,punctuation.separator.delimiter.unison,punctuation.definition.hash.unison (foreground)",
+      "tokenColors: punctuation.definition.list.begin.markdown, punctuation.definition.list.markdown, beginning.punctuation.definition.list.markdown (foreground)",
+      "tokenColors: punctuation.definition.metadata.markdown (foreground)",
+      "tokenColors: punctuation.definition.parameters.begin.bracket.round.php,punctuation.definition.parameters.end.bracket.round.php,punctuation.separator.delimiter.php,punctuation.section.scope.begin.php,punctuation.section.scope.end.php,punctuation.terminator.expression.php,punctuation.definition.arguments.begin.bracket.round.php,punctuation.definition.arguments.end.bracket.round.php,punctuation.definition.storage-type.begin.bracket.round.php,punctuation.definition.storage-type.end.bracket.round.php,punctuation.definition.array.begin.bracket.round.php,punctuation.definition.array.end.bracket.round.php,punctuation.definition.begin.bracket.round.php,punctuation.definition.end.bracket.round.php,punctuation.definition.begin.bracket.curly.php,punctuation.definition.end.bracket.curly.php,punctuation.definition.section.switch-block.end.bracket.curly.php,punctuation.definition.section.switch-block.start.bracket.curly.php,punctuation.definition.section.switch-block.begin.bracket.curly.php,punctuation.definition.section.switch-block.end.bracket.curly.php (foreground)",
+      "tokenColors: punctuation.definition.string.begin.markdown, punctuation.definition.string.end.markdown, punctuation.definition.metadata.markdown (foreground)",
+      "tokenColors: punctuation.section.array.begin.php (foreground)",
+      "tokenColors: punctuation.section.array.end.php (foreground)",
+      "tokenColors: punctuation.section.block.begin.bracket.curly.cpp,punctuation.section.block.end.bracket.curly.cpp,punctuation.terminator.statement.c,punctuation.section.block.begin.bracket.curly.c,punctuation.section.block.end.bracket.curly.c,punctuation.section.parens.begin.bracket.round.c,punctuation.section.parens.end.bracket.round.c,punctuation.section.parameters.begin.bracket.round.c,punctuation.section.parameters.end.bracket.round.c (foreground)",
+      "tokenColors: punctuation.section.block.begin.java,punctuation.section.block.end.java,punctuation.definition.method-parameters.begin.java,punctuation.definition.method-parameters.end.java,meta.method.identifier.java,punctuation.section.method.begin.java,punctuation.section.method.end.java,punctuation.terminator.java,punctuation.section.class.begin.java,punctuation.section.class.end.java,punctuation.section.inner-class.begin.java,punctuation.section.inner-class.end.java,meta.method-call.java,punctuation.section.class.begin.bracket.curly.java,punctuation.section.class.end.bracket.curly.java,punctuation.section.method.begin.bracket.curly.java,punctuation.section.method.end.bracket.curly.java,punctuation.separator.period.java,punctuation.bracket.angle.java,punctuation.definition.annotation.java,meta.method.body.java (foreground)",
+      "tokenColors: punctuation.separator.delimiter (foreground)",
+      "tokenColors: punctuation.separator.key-value (foreground)",
+      "tokenColors: punctuation.separator.list.comma.css (foreground)",
+      "tokenColors: punctuation.separator.period.python,punctuation.separator.element.python,punctuation.parenthesis.begin.python,punctuation.parenthesis.end.python (foreground)",
+      "tokenColors: rgb-value (foreground)",
+      "tokenColors: selector.sass (foreground)",
+      "tokenColors: source.java (foreground)",
+      "tokenColors: source.json meta.structure.dictionary.json > constant.language.json,source.json meta.structure.array.json > constant.language.json (foreground)",
+      "tokenColors: source.json meta.structure.dictionary.json > string.quoted.json (foreground)",
+      "tokenColors: source.json meta.structure.dictionary.json > string.quoted.json > punctuation.string (foreground)",
+      "tokenColors: storage.modifier.lifetime.rust (foreground)",
+      "tokenColors: storage.modifier.reference, storage.modifier.pointer (foreground)",
+      "tokenColors: storage.type.function.arrow (foreground)",
+      "tokenColors: support.token.decorator.python,meta.function.decorator.identifier.python (foreground)",
+      "tokenColors: support.type.object.console (foreground)",
+      "tokenColors: support.type.object.dom (foreground)",
+      "tokenColors: support.type.posix-reserved.c,support.type.posix-reserved.cpp (foreground)",
+      "tokenColors: support.type.prelude.elm (foreground)",
+      "tokenColors: support.variable.dom,support.variable.property.dom (foreground)",
+      "tokenColors: support.variable.magic.python (foreground)",
+      "tokenColors: text.variable, text.bracketed (foreground)",
+      "tokenColors: token.package (foreground)",
+      "tokenColors: token.variable.parameter.java (foreground)",
+      "tokenColors: variable, variable.c (foreground)",
+      "tokenColors: variable.interpolation (foreground)",
+      "tokenColors: variable.language.rust (foreground)",
+      "tokenColors: variable.other.class.php (foreground)",
+      "tokenColors: variable.other.constant, variable.other.readwrite (foreground)",
+      "tokenColors: variable.parameter.function (foreground)",
+      "tokenColors: variable.parameter.function.js (foreground)"
+    ]
+  },
+  {
+    "color": "#D7D7D7",
+    "usedFor": [
+      "activityBar.foreground"
+    ]
+  },
+  {
+    "color": "#DD88DD",
+    "usedFor": [
+      "terminal.ansiBrightMagenta"
+    ]
+  },
+  {
+    "color": "#DDDDDD",
+    "usedFor": [
+      "button.secondaryForeground",
+      "dropdown.foreground",
+      "editor.foreground",
+      "editorLineNumber.activeForeground",
+      "foreground",
+      "icon.foreground",
+      "input.foreground",
+      "keybindingLabel.foreground",
+      "menu.foreground",
+      "notificationCenterHeader.foreground",
+      "notifications.foreground",
+      "panelTitle.activeForeground",
+      "sideBar.foreground",
+      "sideBarSectionHeader.foreground",
+      "sideBarTitle.foreground",
+      "terminal.foreground",
+      "titleBar.activeForeground",
+      "tokenColors: constant.other.ellipsis.python (foreground)",
+      "tokenColors: entity.name.namespace (foreground)"
+    ]
+  },
+  {
+    "color": "#DDDDDD33",
+    "usedFor": [
+      "tab.lastPinnedBorder"
+    ]
+  },
+  {
+    "color": "#DFE0E3",
+    "usedFor": [
+      "terminal.ansiBrightBlack"
+    ]
+  },
+  {
+    "color": "#E10013",
+    "usedFor": [
+      "terminal.ansiRed"
+    ]
+  },
+  {
+    "color": "#E2C08D",
+    "usedFor": [
+      "chat.editedFileForeground"
+    ]
+  },
+  {
+    "color": "#E394DC",
+    "usedFor": [
+      "tokenColors: beginning.punctuation.definition.quote.markdown.xi (foreground)",
+      "tokenColors: keyword.other.template.begin, keyword.other.template.end, keyword.other.substitution.begin, keyword.other.substitution.end (foreground)",
+      "tokenColors: markup.inline.raw.markdown, markup.inline.raw.string.markdown (foreground)",
+      "tokenColors: markup.inserted.diff (foreground)",
+      "tokenColors: meta.definition.class.inherited.classes.groovy (foreground)",
+      "tokenColors: meta.property-value.css (foreground)",
+      "tokenColors: source.ini (foreground)",
+      "tokenColors: source.json meta.structure.dictionary.json > value.json > string.quoted.json,source.json meta.structure.array.json > value.json > string.quoted.json,source.json meta.structure.dictionary.json > value.json > string.quoted.json > punctuation,source.json meta.structure.array.json > value.json > string.quoted.json > punctuation (foreground)",
+      "tokenColors: string, punctuation.definition.string.begin, punctuation.definition.string.end (foreground)"
+    ]
+  },
+  {
+    "color": "#E4E4E413",
+    "usedFor": [
+      "diffEditor.diagonalFill"
+    ]
+  },
+  {
+    "color": "#E4E4E45E",
+    "usedFor": [
+      "tokenColors: beginning.punctuation.definition.list.markdown.xi (foreground)",
+      "tokenColors: punctuation.definition.tag.xi (foreground)"
+    ]
+  },
+  {
+    "color": "#E90215",
+    "usedFor": [
+      "terminal.ansiBrightRed"
+    ]
+  },
+  {
+    "color": "#EBC88D",
+    "usedFor": [
+      "tokenColors: constant.numeric (foreground)",
+      "tokenColors: constant.other.color (foreground)",
+      "tokenColors: entity.name.function.js,support.function.console.js (foreground)",
+      "tokenColors: entity.name.section.markdown (foreground)",
+      "tokenColors: fenced_code.block.language.markdown, markup.fenced_code.block.markdown fenced_code.block.language (foreground)",
+      "tokenColors: keyword.other.unit (foreground)"
+    ]
+  },
+  {
+    "color": "#EFB080",
+    "usedFor": [
+      "tokenColors: entity.global.clojure (foreground)",
+      "tokenColors: entity.name.class, variable.other.class.js, variable.other.class.ts, entity.name.class.identifier.namespace.type (foreground)",
+      "tokenColors: entity.name.function, meta.require, support.function, variable.function (foreground)",
+      "tokenColors: entity.name.function.xi (foreground)",
+      "tokenColors: entity.name.label.cs, entity.name.scope-resolution.function.call, entity.name.scope-resolution.function.definition (foreground)",
+      "tokenColors: entity.name.lifetime.rust (foreground)",
+      "tokenColors: entity.name.package.go (foreground)",
+      "tokenColors: entity.name.type (foreground)",
+      "tokenColors: entity.name.type.module, support.module.node, support.type.object.module (foreground)",
+      "tokenColors: entity.name.type.namespace (foreground)",
+      "tokenColors: entity.other.inherited-class (foreground)",
+      "tokenColors: import.storage.java (foreground)",
+      "tokenColors: keyword.operator.assignment.go (foreground)",
+      "tokenColors: markup.changed.diff (foreground)",
+      "tokenColors: punctuation.definition.bold (foreground)",
+      "tokenColors: source.makefile (foreground)",
+      "tokenColors: storage.modifier.import.groovy (foreground)",
+      "tokenColors: storage.modifier.import.java,storage.type.java,storage.type.generic.java (foreground)",
+      "tokenColors: storage.type.annotation.java, storage.type.object.array.java (foreground)",
+      "tokenColors: storage.type.cs (foreground)",
+      "tokenColors: storage.type.php,meta.other.type.phpdoc.php,keyword.other.type.php,keyword.other.array.phpdoc.php (foreground)",
+      "tokenColors: support.constant.math (foreground)",
+      "tokenColors: support.function (foreground)",
+      "tokenColors: support.other.namespace.use.php,support.other.namespace.use-as.php,support.other.namespace.php,entity.other.alias.php,meta.interface.php (foreground)",
+      "tokenColors: support.type.primitive (foreground)",
+      "tokenColors: support.type.swift, support.type.vb.asp (foreground)",
+      "tokenColors: support.variable.semantic.hlsl (foreground)",
+      "tokenColors: token.storage.type.java (foreground)",
+      "tokenColors: variable.parameter.function.language.special.self.python (foreground)"
+    ]
+  },
+  {
+    "color": "#F14C4C",
+    "usedFor": [
+      "markdownAlert.caution.foreground",
+      "tokenColors: invalid.illegal.non-null-typehinted.php (foreground)",
+      "tokenColors: token.error-token (foreground)"
+    ]
+  },
+  {
+    "color": "#F14C4C30",
+    "usedFor": [
+      "diffEditor.removedTextBackground"
+    ]
+  },
+  {
+    "color": "#F1F1F133",
+    "usedFor": [
+      "statusBarItem.hoverBackground"
+    ]
+  },
+  {
+    "color": "#F3D282",
+    "usedFor": [
+      "terminal.ansiBrightYellow"
+    ]
+  },
+  {
+    "color": "#F85149",
+    "usedFor": [
+      "errorForeground"
+    ]
+  },
+  {
+    "color": "#F8C762",
+    "usedFor": [
+      "tokenColors: constant.character.format.placeholder.other.python (foreground)",
+      "tokenColors: control.elements, keyword.operator.less (foreground)",
+      "tokenColors: entity.other.attribute-name.class.css (foreground)",
+      "tokenColors: inline-color-decoration rgb-value (foreground)",
+      "tokenColors: keyword.operator.quantifier.regexp (foreground)",
+      "tokenColors: less rgb-value (foreground)",
+      "tokenColors: markup.bold,todo.bold (foreground)",
+      "tokenColors: punctuation.definition.bold.markdown (foreground)",
+      "tokenColors: punctuation.definition.constant (foreground)",
+      "tokenColors: storage.type.haskell (foreground)",
+      "tokenColors: support.constant.color.w3c-standard-color-name.css, support.constant.color.w3c-standard-color-name.scss (foreground)",
+      "tokenColors: support.constant.core.rust (foreground)",
+      "tokenColors: support.constant.elm (foreground)",
+      "tokenColors: support.constant.ext.php,support.constant.std.php,support.constant.core.php,support.constant.parser-token.php (foreground)",
+      "tokenColors: support.constant.json (foreground)",
+      "tokenColors: support.constant.property.math (foreground)",
+      "tokenColors: support.variable.property.process (foreground)",
+      "tokenColors: token.warn-token (foreground)",
+      "tokenColors: variable.parameter.function.python, variable.parameter.function.language.python (foreground)",
+      "tokenColors: wikiword.xi (foreground)"
+    ]
+  },
+  {
+    "color": "#F8F8F8",
+    "usedFor": [
+      "badge.foreground"
+    ]
+  },
+  {
+    "color": "#FAD075",
+    "usedFor": [
+      "tokenColors: meta.tag (foreground)"
+    ]
+  },
+  {
+    "color": "#FFFFFF",
+    "usedFor": [
+      "activityBarBadge.foreground",
+      "button.foreground",
+      "list.activeSelectionIconForeground",
+      "settings.headerForeground",
+      "statusBarItem.hoverForeground",
+      "statusBarItem.remoteForeground",
+      "tab.activeForeground",
+      "terminal.ansiWhite"
+    ]
+  },
+  {
+    "color": "#FFFFFF12",
+    "usedFor": [
+      "button.border"
+    ]
+  },
+  {
+    "color": "#FFFFFF17",
+    "usedFor": [
+      "editorGroup.border"
+    ]
+  },
+  {
+    "color": "#FFFFFFA0",
+    "usedFor": [
+      "tab.selectedForeground"
+    ]
+  }
+]
